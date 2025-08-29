@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JKBG Construction Company</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+    <main class="content">
+      <section class="container homepage-header">
+        <h2>Welcome to JKBG Construction Company Ltd.</h2>
+        <p>Explore our key areas of expertise:</p>
+        <ul class="toc-list">
+          <li><a href="#services"><i class="fas fa-hammer"></i> What We Do</a></li>
+          <li><a href="#expertise"><i class="fas fa-lightbulb"></i> Our Expertise</a></li>
+          <li><a href="#team"><i class="fas fa-users"></i> Meet Our Team</a></li>
+          <li><a href="#quality"><i class="fas fa-check-circle"></i> Commitment to Quality</a></li>
+          <li><a href="#portfolio"><i class="fas fa-folder-open"></i> Project Portfolio</a></li>
+          <li><a href="#contact"><i class="fas fa-phone-alt"></i> Contact Us</a></li>
+        </ul>
+      </section>
+
+      <section class="container" id="about">
+        <h2>About Us</h2>
+        <p>JKBG is a locally owned Kenyan company specializing in engineering construction and project management. We serve individuals, developers, and public agencies with advanced building technology and a commitment to quality, safety, and innovation.</p>
+        <ul>
+          <li><strong>Vision:</strong> Regional leader in civil engineering and building services</li>
+          <li><strong>Mission:</strong> Deliver efficient, affordable, and sustainable construction solutions</li>
+          <li><strong>Values:</strong> Professionalism, integrity, creativity, and lasting results</li>
+        </ul>
+      </section>
+
+      <section class="container" id="services">
+        <h2>Our Services</h2>
+        <ul>
+          <li>Architectural & Structural Designs</li>
+          <li>Bill of Quantities</li>
+          <li>Plan Approvals</li>
+          <li>Project Management</li>
+          <li>Contracting & Consultancy</li>
+          <li>General Construction</li>
+          <li>Electrical Works</li>
+        </ul>
+      </section>
+
+      <section class="container" id="expertise">
+        <h2>Our Expertise</h2>
+        <p>We specialize in diverse construction projects, embrace technological innovation, and deliver expert craftsmanship with a strong commitment to safety and sustainability.</p>
+      </section>
+
+      <section class="container" id="team">
+        <h2>Meet Our Team</h2>
+        <p>Our team is built on collaboration, craftsmanship, innovation, and dedication to quality. We bring passion and professionalism to every project.</p>
+      </section>
+
+      <section class="container" id="quality">
+        <h2>Commitment to Quality</h2>
+        <p>We implement rigorous quality control, maintain client-focused communication, and ensure every project meets the highest standards of excellence.</p>
+      </section>
+
+      <section class="container" id="portfolio">
+        <h2>Project Portfolio</h2>
+        <div class="project">
+          <img src="" alt="Residential Project" />
+          <h3>Residential Projects</h3>
+          <p>From luxurious homes to elegant apartments, we create stylish living spaces tailored to client needs.</p>
+        </div>
+        <div class="project">
+          <img src="images/commercial.jpg" alt="Commercial Project" />
+          <h3>Commercial Projects</h3>
+          <p>Retail stores, offices, hotels, and restaurants—functional and visually striking commercial spaces.</p>
+        </div>
+        <div class="project-docs">
+          <h3>Download Our Company Profile</h3>
+          <p>For a detailed overview of our services, team, and past projects, download our company profile:</p>
+          <a href="JKBG-Company-Profile.pdf" target="_blank" class="download-btn">📄 View PDF</a>
+        </div>
+      </section>
+
+      <section class="container" id="properties">
+        <h2>Available Properties for Sale</h2>
+        <div class="property-filters">
+          <label for="locationFilter">Location:</label>
+          <select id="locationFilter">
+            <option value="all">All</option>
+            <option value="Nairobi">Nairobi</option>
+            <option value="Diani">Diani</option>
+            <option value="Mombasa">Mombasa</option>
+          </select>
+          <label for="priceFilter">Max Price (KES):</label>
+          <input type="number" id="priceFilter" placeholder="e.g. 10000000" />
+          <button onclick="filterProperties()">Filter</button>
+        </div>
+        <div class="property-gallery" id="propertyGallery">
+          <div class="property-card" data-location="Diani" data-price="12000000" onclick="openModal('3-Bedroom House in Diani', 'KES 12,000,000', 'images/property1.jpg')">
+            <img src="images/property1.jpg" alt="Property 1" />
+            <p>3-Bedroom House in Diani – KES 12,000,000</p>
+          </div>
+          <div class="property-card" data-location="Nairobi" data-price="8500000" onclick="openModal('2-Bedroom Apartment in Nairobi', 'KES 8,500,000', 'images/property2.jpg')">
+            <img src="images/property2.jpg" alt="Property 2" />
+            <p>2-Bedroom Apartment in Nairobi – KES 8,500,000</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="container" id="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Location:</strong> Malaa Center, Kangundo Road</p>
+        <p><strong>Phone:</strong> 0720 836 939 / 0769 692 267</p>
+        <p><strong>Email:</strong> <a href="mailto:jkbgconstruction@gmail.com">jkbgconstruction@gmail.com</a></p>
+        <p><strong>Facebook:</strong> JKBG Construction Company</p>
+        <p>We’re excited to connect and help bring your vision to life. Reach out today!</p>
+      </section>
+
+      <button id="backToTop" title="Back to Top"><i class="fas fa-arrow-up"></i></button>
+    </main>
+  </div>
+
+  <div id="propertyModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img id="modalImage" src="" alt="" />
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
